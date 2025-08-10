@@ -7,9 +7,10 @@ variables:
     type: select
     name: Debian 版本
     options:
+      - { name: 'Debian 13', value: 'trixie'}
       - { name: 'Debian 12', value: 'bookworm' }
       - { name: 'Debian 11', value: 'bullseye' }
-    default: 'bookworm'
+    default: 'trixie'
 ---
 
 ## 镜像配置
